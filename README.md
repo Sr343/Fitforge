@@ -104,3 +104,6 @@ Fotos, medidas y planes se guardan solo en el navegador del teléfono. Borrar lo
 - Campo Embarazo / lactancia: no se calculan calorías ni déficit; se remite a profesional y se dan pautas de seguridad alimentaria.
 
 Pendiente: CSP, MediaPipe alojado localmente, copia cifrada con contraseña, protecciones contra trastornos alimentarios y regla de verduras.
+
+
+Publicado en GitHub Pages.
