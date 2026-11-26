@@ -1,0 +1,710 @@
+[
+ {
+  "id": "arepa_huevo",
+  "name": "Arepa con huevo revuelto",
+  "meals": [
+   "desayuno",
+   "cena"
+  ],
+  "minutes": 10,
+  "servings": 1,
+  "ingredients": {
+   "harina_maiz": 70,
+   "huevo": 100,
+   "cebolla": 20,
+   "tomate": 40,
+   "aceite": 5
+  },
+  "steps": [
+   "Mezcla la harina con agua tibia y sal hasta formar una masa suave.",
+   "Forma la arepa y cocínala en sartén o budare 5-6 min por lado.",
+   "Sofríe cebolla y tomate, agrega los huevos batidos y revuelve."
+  ],
+  "approxKcal": 450,
+  "approxProtein": 18,
+  "costTier": 1
+ },
+ {
+  "id": "avena_cambur",
+  "name": "Avena con leche y cambur",
+  "meals": [
+   "desayuno",
+   "merienda"
+  ],
+  "minutes": 7,
+  "servings": 1,
+  "ingredients": {
+   "avena": 50,
+   "leche": 250,
+   "cambur": 100
+  },
+  "steps": [
+   "Calienta la leche con la avena 4-5 min removiendo.",
+   "Sirve con el cambur en rodajas. Canela opcional."
+  ],
+  "approxKcal": 430,
+  "approxProtein": 16,
+  "costTier": 1
+ },
+ {
+  "id": "arroz_caraotas_huevo",
+  "name": "Arroz, caraotas y huevo",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 20,
+  "servings": 1,
+  "ingredients": {
+   "arroz": 70,
+   "caraotas": 60,
+   "huevo": 50,
+   "cebolla": 20,
+   "aceite": 5
+  },
+  "steps": [
+   "Cocina las caraotas (ideal: remojadas desde la noche anterior; o usa caraotas cocidas (la cantidad de la lista es en seco; mira la equivalencia en cocido)).",
+   "Prepara el arroz.",
+   "Fríe o sancocha el huevo y sirve todo junto."
+  ],
+  "approxKcal": 580,
+  "approxProtein": 24,
+  "costTier": 1
+ },
+ {
+  "id": "lentejas_guisadas",
+  "name": "Lentejas guisadas con arroz",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 30,
+  "servings": 1,
+  "ingredients": {
+   "lentejas": 70,
+   "arroz": 60,
+   "zanahoria": 40,
+   "cebolla": 30,
+   "tomate": 40,
+   "aceite": 5
+  },
+  "steps": [
+   "Sofríe cebolla, tomate y zanahoria picados.",
+   "Agrega las lentejas lavadas y 3 veces su volumen de agua; cocina 20-25 min.",
+   "Sirve con arroz."
+  ],
+  "approxKcal": 540,
+  "approxProtein": 22,
+  "costTier": 1
+ },
+ {
+  "id": "sardinas_guisadas",
+  "name": "Sardinas guisadas con arepa",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 15,
+  "servings": 1,
+  "ingredients": {
+   "sardinas": 120,
+   "tomate": 60,
+   "cebolla": 30,
+   "harina_maiz": 70
+  },
+  "steps": [
+   "Prepara las arepas.",
+   "Sofríe cebolla y tomate, añade las sardinas desmenuzadas 3-4 min.",
+   "Rellena o acompaña las arepas."
+  ],
+  "approxKcal": 520,
+  "approxProtein": 36,
+  "costTier": 1
+ },
+ {
+  "id": "pasta_atun",
+  "name": "Pasta con atún y tomate",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 15,
+  "servings": 1,
+  "ingredients": {
+   "pasta": 90,
+   "atun": 120,
+   "tomate": 80,
+   "cebolla": 30,
+   "aceite": 5
+  },
+  "steps": [
+   "Cocina la pasta en agua con sal.",
+   "Sofríe cebolla y tomate, agrega el atún escurrido.",
+   "Mezcla con la pasta."
+  ],
+  "approxKcal": 540,
+  "approxProtein": 44,
+  "costTier": 2
+ },
+ {
+  "id": "pollo_papa",
+  "name": "Pollo guisado con papa y zanahoria",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 35,
+  "servings": 1,
+  "ingredients": {
+   "pollo": 150,
+   "papa": 150,
+   "zanahoria": 50,
+   "cebolla": 30,
+   "pimenton": 20,
+   "aceite": 5
+  },
+  "steps": [
+   "Dora el pollo en trozos.",
+   "Añade cebolla, pimentón, papa y zanahoria en cubos y un poco de agua.",
+   "Tapa y cocina 20-25 min hasta que la papa esté blanda."
+  ],
+  "approxKcal": 380,
+  "approxProtein": 35,
+  "costTier": 2
+ },
+ {
+  "id": "tortilla_papa",
+  "name": "Tortilla de papa",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 25,
+  "servings": 1,
+  "ingredients": {
+   "huevo": 150,
+   "papa": 150,
+   "cebolla": 30,
+   "aceite": 10
+  },
+  "steps": [
+   "Cocina la papa en láminas finas con la cebolla a fuego medio.",
+   "Mezcla con los huevos batidos.",
+   "Cuaja en sartén por ambos lados."
+  ],
+  "approxKcal": 430,
+  "approxProtein": 22,
+  "costTier": 1
+ },
+ {
+  "id": "arroz_pollo",
+  "name": "Arroz con pollo",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 35,
+  "servings": 1,
+  "ingredients": {
+   "arroz": 80,
+   "pollo": 120,
+   "zanahoria": 40,
+   "pimenton": 20,
+   "cebolla": 30,
+   "aceite": 5
+  },
+  "steps": [
+   "Dora el pollo en trozos pequeños con cebolla y pimentón.",
+   "Agrega arroz, zanahoria y el doble de agua que de arroz.",
+   "Cocina tapado a fuego bajo 18-20 min."
+  ],
+  "approxKcal": 510,
+  "approxProtein": 32,
+  "costTier": 2
+ },
+ {
+  "id": "picadillo_platano",
+  "name": "Carne molida con plátano",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 25,
+  "servings": 1,
+  "ingredients": {
+   "carne_molida": 120,
+   "platano": 150,
+   "tomate": 50,
+   "cebolla": 30
+  },
+  "steps": [
+   "Cocina el plátano sancochado u horneado.",
+   "Guisa la carne con cebolla y tomate 10-12 min.",
+   "Sirve juntos."
+  ],
+  "approxKcal": 510,
+  "approxProtein": 23,
+  "costTier": 2
+ },
+ {
+  "id": "garbanzos_guisados",
+  "name": "Garbanzos guisados con papa",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 30,
+  "servings": 1,
+  "ingredients": {
+   "garbanzos": 70,
+   "papa": 100,
+   "tomate": 50,
+   "cebolla": 30,
+   "aceite": 5
+  },
+  "steps": [
+   "Usa garbanzos remojados y cocidos, o de lata (la cantidad de la lista es en seco; mira la equivalencia en cocido).",
+   "Sofríe cebolla y tomate, agrega papa en cubos y agua.",
+   "Añade los garbanzos y cocina hasta que la papa ablande."
+  ],
+  "approxKcal": 400,
+  "approxProtein": 16,
+  "costTier": 1
+ },
+ {
+  "id": "huevos_caraotas_pan",
+  "name": "Huevos con caraotas y pan",
+  "meals": [
+   "desayuno",
+   "cena"
+  ],
+  "minutes": 10,
+  "servings": 1,
+  "ingredients": {
+   "huevo": 100,
+   "caraotas": 50,
+   "pan": 60
+  },
+  "steps": [
+   "Calienta las caraotas cocidas (la cantidad de la lista es en seco; mira la equivalencia en cocido).",
+   "Prepara los huevos al gusto.",
+   "Sirve con pan."
+  ],
+  "approxKcal": 470,
+  "approxProtein": 28,
+  "costTier": 1
+ },
+ {
+  "id": "yuca_queso_huevo",
+  "name": "Yuca con queso y huevo",
+  "meals": [
+   "desayuno",
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 25,
+  "servings": 1,
+  "ingredients": {
+   "yuca": 200,
+   "queso": 50,
+   "huevo": 50
+  },
+  "steps": [
+   "Sancocha la yuca pelada 20 min.",
+   "Sirve con queso rallado y un huevo."
+  ],
+  "approxKcal": 520,
+  "approxProtein": 18,
+  "costTier": 2
+ },
+ {
+  "id": "batido_cambur",
+  "name": "Batido de cambur, avena y maní",
+  "meals": [
+   "merienda",
+   "desayuno"
+  ],
+  "minutes": 5,
+  "servings": 1,
+  "ingredients": {
+   "leche": 300,
+   "cambur": 100,
+   "avena": 30,
+   "mantequilla_mani": 15
+  },
+  "steps": [
+   "Licúa todo hasta que quede uniforme."
+  ],
+  "approxKcal": 470,
+  "approxProtein": 18,
+  "costTier": 2
+ },
+ {
+  "id": "higado_encebollado",
+  "name": "Hígado encebollado con arroz",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 20,
+  "servings": 1,
+  "ingredients": {
+   "higado": 100,
+   "cebolla": 80,
+   "arroz": 70,
+   "aceite": 5
+  },
+  "steps": [
+   "Prepara el arroz.",
+   "Sofríe la cebolla en tiras.",
+   "Agrega el hígado en tiras y cocina 5-7 min hasta que esté bien cocido por dentro (sin partes rosadas)."
+  ],
+  "approxKcal": 450,
+  "approxProtein": 24,
+  "costTier": 1,
+  "maxPerWeek": 1,
+  "avoidPregnancy": true,
+  "warning": "El hígado es muy rico en vitamina A: máximo una vez por semana. No se recomienda durante el embarazo."
+ },
+ {
+  "id": "sopa_lentejas_auyama",
+  "name": "Sopa de lentejas y auyama",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 30,
+  "servings": 1,
+  "ingredients": {
+   "lentejas": 60,
+   "auyama": 150,
+   "zanahoria": 50,
+   "cebolla": 30
+  },
+  "steps": [
+   "Hierve las lentejas con la auyama y zanahoria en cubos 25 min.",
+   "Añade la cebolla sofrita y sal al gusto."
+  ],
+  "approxKcal": 280,
+  "approxProtein": 17,
+  "costTier": 1
+ },
+ {
+  "id": "arepa_queso",
+  "name": "Arepa con queso",
+  "meals": [
+   "desayuno",
+   "cena"
+  ],
+  "minutes": 12,
+  "servings": 1,
+  "ingredients": {
+   "harina_maiz": 70,
+   "queso": 60
+  },
+  "steps": [
+   "Prepara la arepa.",
+   "Ábrela y rellena con queso."
+  ],
+  "approxKcal": 410,
+  "approxProtein": 16,
+  "costTier": 2
+ },
+ {
+  "id": "pan_mani_cambur",
+  "name": "Pan con mantequilla de maní y cambur",
+  "meals": [
+   "desayuno",
+   "merienda"
+  ],
+  "minutes": 3,
+  "servings": 1,
+  "ingredients": {
+   "pan": 60,
+   "mantequilla_mani": 30,
+   "cambur": 100
+  },
+  "steps": [
+   "Unta el pan y agrega rodajas de cambur."
+  ],
+  "approxKcal": 420,
+  "approxProtein": 14,
+  "costTier": 2
+ },
+ {
+  "id": "ensalada_atun_papa",
+  "name": "Ensalada de atún y papa",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 20,
+  "servings": 1,
+  "ingredients": {
+   "atun": 120,
+   "papa": 150,
+   "cebolla": 20,
+   "tomate": 60,
+   "aceite": 5
+  },
+  "steps": [
+   "Sancocha la papa en cubos.",
+   "Mezcla con atún, cebolla y tomate picados.",
+   "Aliña con aceite, sal y limón."
+  ],
+  "approxKcal": 320,
+  "approxProtein": 35,
+  "costTier": 2
+ },
+ {
+  "id": "arroz_frito_huevo",
+  "name": "Arroz frito con huevo y repollo",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 15,
+  "servings": 1,
+  "ingredients": {
+   "arroz": 80,
+   "huevo": 100,
+   "repollo": 80,
+   "zanahoria": 30,
+   "aceite": 8
+  },
+  "steps": [
+   "Ideal con arroz del día anterior.",
+   "Saltea repollo y zanahoria en tiras.",
+   "Agrega el arroz y los huevos batidos, revuelve hasta cuajar."
+  ],
+  "approxKcal": 530,
+  "approxProtein": 20,
+  "costTier": 1
+ },
+ {
+  "id": "pollo_arroz_ensalada",
+  "name": "Pollo a la plancha, arroz y ensalada de repollo",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 25,
+  "servings": 1,
+  "ingredients": {
+   "pollo": 150,
+   "arroz": 70,
+   "repollo": 80,
+   "zanahoria": 40,
+   "aceite": 5
+  },
+  "steps": [
+   "Sazona el pollo y cocínalo a la plancha 6-7 min por lado.",
+   "Prepara el arroz.",
+   "Ralla repollo y zanahoria, aliña con limón y sal."
+  ],
+  "approxKcal": 510,
+  "approxProtein": 38,
+  "costTier": 2
+ },
+ {
+  "id": "caraotas_platano_queso",
+  "name": "Caraotas con plátano y queso",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 20,
+  "servings": 1,
+  "ingredients": {
+   "caraotas": 60,
+   "platano": 150,
+   "queso": 40
+  },
+  "steps": [
+   "Calienta las caraotas cocidas (la cantidad de la lista es en seco; mira la equivalencia en cocido).",
+   "Cocina el plátano.",
+   "Sirve con queso rallado."
+  ],
+  "approxKcal": 490,
+  "approxProtein": 22,
+  "costTier": 2
+ },
+ {
+  "id": "pasta_carne",
+  "name": "Pasta con carne molida",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 20,
+  "servings": 1,
+  "ingredients": {
+   "pasta": 90,
+   "carne_molida": 100,
+   "tomate": 80,
+   "cebolla": 30
+  },
+  "steps": [
+   "Cocina la pasta.",
+   "Guisa la carne con cebolla y tomate 12 min.",
+   "Mezcla y sirve."
+  ],
+  "approxKcal": 610,
+  "approxProtein": 30,
+  "costTier": 2
+ },
+ {
+  "id": "yogur_avena",
+  "name": "Yogur con avena y cambur",
+  "meals": [
+   "desayuno",
+   "merienda"
+  ],
+  "minutes": 3,
+  "servings": 1,
+  "ingredients": {
+   "yogur": 200,
+   "avena": 40,
+   "cambur": 100
+  },
+  "steps": [
+   "Mezcla todo en un tazón."
+  ],
+  "approxKcal": 360,
+  "approxProtein": 13,
+  "costTier": 2
+ },
+ {
+  "id": "revoltillo_sardina",
+  "name": "Revoltillo de sardina con arepa",
+  "meals": [
+   "desayuno",
+   "cena"
+  ],
+  "minutes": 12,
+  "servings": 1,
+  "ingredients": {
+   "huevo": 100,
+   "sardinas": 60,
+   "tomate": 40,
+   "cebolla": 20,
+   "harina_maiz": 70
+  },
+  "steps": [
+   "Prepara la arepa.",
+   "Sofríe cebolla y tomate, añade la sardina y los huevos y revuelve."
+  ],
+  "approxKcal": 540,
+  "approxProtein": 33,
+  "costTier": 1
+ },
+ {
+  "id": "panquecas_avena",
+  "name": "Panquecas de avena y cambur",
+  "meals": [
+   "desayuno",
+   "merienda"
+  ],
+  "minutes": 15,
+  "servings": 1,
+  "ingredients": {
+   "avena": 60,
+   "huevo": 100,
+   "cambur": 100,
+   "leche": 50
+  },
+  "steps": [
+   "Licúa todo.",
+   "Cocina porciones en sartén antiadherente 2 min por lado."
+  ],
+  "approxKcal": 490,
+  "approxProtein": 23,
+  "costTier": 1
+ },
+ {
+  "id": "lentejas_arroz_cebolla",
+  "name": "Arroz con lentejas y cebolla dorada",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 30,
+  "servings": 1,
+  "ingredients": {
+   "lentejas": 60,
+   "arroz": 60,
+   "cebolla": 100,
+   "aceite": 10
+  },
+  "steps": [
+   "Cocina las lentejas 10 min, añade el arroz y agua; cocina 18 min más.",
+   "Dora la cebolla en tiras y ponla encima. Plato habitual en Medio Oriente (mujaddara)."
+  ],
+  "approxKcal": 550,
+  "approxProtein": 20,
+  "costTier": 1
+ },
+ {
+  "id": "huevos_duros_naranja",
+  "name": "Huevos duros y naranja",
+  "meals": [
+   "merienda"
+  ],
+  "minutes": 12,
+  "servings": 1,
+  "ingredients": {
+   "huevo": 100,
+   "naranja": 150
+  },
+  "steps": [
+   "Hierve los huevos 10-11 min.",
+   "Acompaña con una naranja."
+  ],
+  "approxKcal": 210,
+  "approxProtein": 14,
+  "costTier": 1
+ },
+ {
+  "id": "pure_pollo",
+  "name": "Puré de papa con pollo desmechado",
+  "meals": [
+   "almuerzo",
+   "cena"
+  ],
+  "minutes": 30,
+  "servings": 1,
+  "ingredients": {
+   "papa": 200,
+   "pollo": 120,
+   "leche": 50,
+   "mantequilla": 5,
+   "cebolla": 20
+  },
+  "steps": [
+   "Hierve el pollo con cebolla y desmenúzalo.",
+   "Hierve y machaca la papa con leche y mantequilla."
+  ],
+  "approxKcal": 370,
+  "approxProtein": 31,
+  "costTier": 2
+ },
+ {
+  "id": "mani_cambur",
+  "name": "Maní y cambur",
+  "meals": [
+   "merienda"
+  ],
+  "minutes": 1,
+  "servings": 1,
+  "ingredients": {
+   "mani": 30,
+   "cambur": 100
+  },
+  "steps": [
+   "Listo para comer."
+  ],
+  "approxKcal": 260,
+  "approxProtein": 9,
+  "costTier": 1
+ }
+]

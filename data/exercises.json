@@ -1,0 +1,2304 @@
+[
+  {
+    "id": "bw_pushup",
+    "name": "Flexiones",
+    "aliases": [
+      "lagartijas"
+    ],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders",
+      "core"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-15",
+    "restSeconds": 60,
+    "instructions": [
+      "Manos ligeramente más anchas que los hombros.",
+      "Mantén el cuerpo recto y baja con control.",
+      "Empuja sin encoger los hombros."
+    ],
+    "cautions": "Detén el ejercicio si aparece dolor articular agudo."
+  },
+  {
+    "id": "bw_incline_pushup",
+    "name": "Flexiones inclinadas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "superficie estable"
+    ],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "10-20",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_diamond_pushup",
+    "name": "Flexiones diamante",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "triceps"
+    ],
+    "secondaryMuscles": [
+      "chest",
+      "shoulders"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "6-12",
+    "restSeconds": 75
+  },
+  {
+    "id": "bw_pike_pushup",
+    "name": "Pike push-up",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "core"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "push_vertical",
+    "defaultSets": 3,
+    "repRange": "6-12",
+    "restSeconds": 75
+  },
+  {
+    "id": "bw_pullup",
+    "name": "Dominadas",
+    "aliases": [
+      "pull-ups"
+    ],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "core"
+    ],
+    "equipment": [
+      "barra de dominadas"
+    ],
+    "level": "intermediate",
+    "movement": "pull_vertical",
+    "defaultSets": 4,
+    "repRange": "4-10",
+    "restSeconds": 120
+  },
+  {
+    "id": "bw_inverted_row",
+    "name": "Remo invertido",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "rear_delts"
+    ],
+    "equipment": [
+      "barra baja estable"
+    ],
+    "level": "beginner",
+    "movement": "pull_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-15",
+    "restSeconds": 75
+  },
+  {
+    "id": "bw_squat",
+    "name": "Sentadilla con peso corporal",
+    "aliases": [
+      "air squat"
+    ],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_reverse_lunge",
+    "name": "Zancadas inversas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "lunge",
+    "defaultSets": 3,
+    "repRange": "8-12 por lado",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_bulgarian_split",
+    "name": "Sentadilla búlgara",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "banco estable"
+    ],
+    "level": "intermediate",
+    "movement": "lunge",
+    "defaultSets": 3,
+    "repRange": "8-12 por lado",
+    "restSeconds": 90
+  },
+  {
+    "id": "bw_glute_bridge",
+    "name": "Puente de glúteos",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "hinge",
+    "defaultSets": 3,
+    "repRange": "12-20",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_calf_raise",
+    "name": "Elevación de talones",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "calf",
+    "defaultSets": 4,
+    "repRange": "15-25",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_plank",
+    "name": "Plancha frontal",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "glutes"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "isometric",
+    "defaultSets": 3,
+    "repRange": "20-45 s",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_dead_bug",
+    "name": "Dead bug",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "core_control",
+    "defaultSets": 3,
+    "repRange": "8-12 por lado",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_mountain_climber",
+    "name": "Escaladores",
+    "aliases": [
+      "mountain climbers"
+    ],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "legs"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "conditioning",
+    "defaultSets": 4,
+    "repRange": "30 s",
+    "restSeconds": 30
+  },
+  {
+    "id": "bw_burpee",
+    "name": "Burpees",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "core",
+      "legs",
+      "chest"
+    ],
+    "equipment": [],
+    "level": "advanced",
+    "movement": "conditioning",
+    "defaultSets": 4,
+    "repRange": "6-12",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_bench_press",
+    "name": "Press de banca con barra",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "barra",
+      "banco",
+      "discos",
+      "soporte"
+    ],
+    "level": "intermediate",
+    "movement": "push_horizontal",
+    "defaultSets": 4,
+    "repRange": "6-10",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_db_press",
+    "name": "Press con mancuernas",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "mancuernas",
+      "banco"
+    ],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_lat_pulldown",
+    "name": "Jalón al pecho",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "polea alta"
+    ],
+    "level": "beginner",
+    "movement": "pull_vertical",
+    "defaultSets": 4,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_cable_row",
+    "name": "Remo sentado en polea",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "rear_delts"
+    ],
+    "equipment": [
+      "polea baja"
+    ],
+    "level": "beginner",
+    "movement": "pull_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_barbell_squat",
+    "name": "Sentadilla con barra",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "barra",
+      "discos",
+      "rack"
+    ],
+    "level": "intermediate",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "6-10",
+    "restSeconds": 150
+  },
+  {
+    "id": "gym_leg_press",
+    "name": "Prensa de piernas",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "prensa"
+    ],
+    "level": "beginner",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "10-15",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_romanian_deadlift",
+    "name": "Peso muerto rumano",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "glutes",
+      "back"
+    ],
+    "equipment": [
+      "barra o mancuernas"
+    ],
+    "level": "intermediate",
+    "movement": "hinge",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_leg_curl",
+    "name": "Curl femoral",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "máquina de curl femoral"
+    ],
+    "level": "beginner",
+    "movement": "knee_flexion",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_shoulder_press",
+    "name": "Press de hombros",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "mancuernas o máquina"
+    ],
+    "level": "beginner",
+    "movement": "push_vertical",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_lateral_raise",
+    "name": "Elevaciones laterales",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "mancuernas o polea"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_face_pull",
+    "name": "Face pull",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "rear_delts",
+      "back"
+    ],
+    "equipment": [
+      "polea",
+      "cuerda"
+    ],
+    "level": "beginner",
+    "movement": "pull_horizontal",
+    "defaultSets": 3,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_biceps_curl",
+    "name": "Curl de bíceps",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "mancuernas o barra"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_triceps_pushdown",
+    "name": "Extensión de tríceps en polea",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "polea alta"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_cable_crunch",
+    "name": "Crunch en polea",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "polea alta",
+      "cuerda"
+    ],
+    "level": "intermediate",
+    "movement": "core_flexion",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_farmers_walk",
+    "name": "Paseo del granjero",
+    "aliases": [
+      "farmer walk"
+    ],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "core",
+      "arms",
+      "legs"
+    ],
+    "equipment": [
+      "mancuernas pesadas"
+    ],
+    "level": "intermediate",
+    "movement": "carry",
+    "defaultSets": 4,
+    "repRange": "20-40 m",
+    "restSeconds": 75
+  },
+  {
+    "id": "bw_knee_pushup",
+    "name": "Flexiones con rodillas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "10-20",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_decline_pushup",
+    "name": "Flexiones declinadas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "superficie estable"
+    ],
+    "level": "intermediate",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-15",
+    "restSeconds": 75
+  },
+  {
+    "id": "bw_archer_pushup",
+    "name": "Flexiones arquero",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [],
+    "level": "advanced",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "5-10 por lado",
+    "restSeconds": 90
+  },
+  {
+    "id": "bw_wide_pushup",
+    "name": "Flexiones abiertas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "10-18",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_dip",
+    "name": "Fondos en paralelas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "paralelas"
+    ],
+    "level": "intermediate",
+    "movement": "push_vertical",
+    "defaultSets": 4,
+    "repRange": "6-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "bw_bench_dip",
+    "name": "Fondos en banco",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "chest"
+    ],
+    "equipment": [
+      "banco estable"
+    ],
+    "level": "beginner",
+    "movement": "push_vertical",
+    "defaultSets": 3,
+    "repRange": "8-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_chinup",
+    "name": "Dominadas supinas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "core"
+    ],
+    "equipment": [
+      "barra de dominadas"
+    ],
+    "level": "intermediate",
+    "movement": "pull_vertical",
+    "defaultSets": 4,
+    "repRange": "4-10",
+    "restSeconds": 120
+  },
+  {
+    "id": "bw_negative_pullup",
+    "name": "Dominadas negativas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "barra de dominadas"
+    ],
+    "level": "beginner",
+    "movement": "pull_vertical",
+    "defaultSets": 3,
+    "repRange": "3-6 lentas",
+    "restSeconds": 90
+  },
+  {
+    "id": "bw_superman",
+    "name": "Superman",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "back_extension",
+    "defaultSets": 3,
+    "repRange": "12-20",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_reverse_snow_angel",
+    "name": "Ángeles invertidos",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "rear_delts"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "pull_horizontal",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_jump_squat",
+    "name": "Sentadilla con salto",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "plyometric",
+    "defaultSets": 4,
+    "repRange": "8-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_sumosquat",
+    "name": "Sentadilla sumo",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_pistol_assisted",
+    "name": "Pistol squat asistida",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "soporte estable"
+    ],
+    "level": "intermediate",
+    "movement": "squat",
+    "defaultSets": 3,
+    "repRange": "5-10 por lado",
+    "restSeconds": 90
+  },
+  {
+    "id": "bw_stepup",
+    "name": "Subidas al banco",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "banco estable"
+    ],
+    "level": "beginner",
+    "movement": "lunge",
+    "defaultSets": 3,
+    "repRange": "10-15 por lado",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_lateral_lunge",
+    "name": "Zancada lateral",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "lunge",
+    "defaultSets": 3,
+    "repRange": "8-12 por lado",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_wall_sit",
+    "name": "Sentadilla isométrica en pared",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "pared"
+    ],
+    "level": "beginner",
+    "movement": "isometric",
+    "defaultSets": 3,
+    "repRange": "30-60 s",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_single_glute_bridge",
+    "name": "Puente de glúteo unilateral",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "hinge",
+    "defaultSets": 3,
+    "repRange": "8-15 por lado",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_hip_thrust",
+    "name": "Hip thrust corporal",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "banco estable"
+    ],
+    "level": "beginner",
+    "movement": "hinge",
+    "defaultSets": 4,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_single_calf",
+    "name": "Elevación de talón unilateral",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "escalón opcional"
+    ],
+    "level": "intermediate",
+    "movement": "calf",
+    "defaultSets": 3,
+    "repRange": "12-20 por lado",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_side_plank",
+    "name": "Plancha lateral",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "glutes"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "isometric",
+    "defaultSets": 3,
+    "repRange": "20-45 s por lado",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_hollow_hold",
+    "name": "Hollow hold",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "isometric",
+    "defaultSets": 3,
+    "repRange": "20-40 s",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_bicycle_crunch",
+    "name": "Crunch bicicleta",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "core_flexion",
+    "defaultSets": 3,
+    "repRange": "16-30 total",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_leg_raise",
+    "name": "Elevaciones de piernas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "hip_flexors"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "core_flexion",
+    "defaultSets": 3,
+    "repRange": "8-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_reverse_crunch",
+    "name": "Crunch inverso",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "core_flexion",
+    "defaultSets": 3,
+    "repRange": "10-18",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_bird_dog",
+    "name": "Bird dog",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "back",
+      "glutes"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "core_control",
+    "defaultSets": 3,
+    "repRange": "8-12 por lado",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_bear_crawl",
+    "name": "Bear crawl",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "core",
+      "shoulders",
+      "legs"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "conditioning",
+    "defaultSets": 4,
+    "repRange": "20-40 s",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_high_knees",
+    "name": "Rodillas altas",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "legs",
+      "core"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "conditioning",
+    "defaultSets": 4,
+    "repRange": "30-45 s",
+    "restSeconds": 30
+  },
+  {
+    "id": "bw_jumping_jack",
+    "name": "Jumping jacks",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "legs",
+      "shoulders"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "conditioning",
+    "defaultSets": 4,
+    "repRange": "30-60 s",
+    "restSeconds": 30
+  },
+  {
+    "id": "bw_skater_jump",
+    "name": "Saltos de patinador",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "plyometric",
+    "defaultSets": 4,
+    "repRange": "12-20 total",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_broad_jump",
+    "name": "Salto horizontal",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "espacio libre"
+    ],
+    "level": "advanced",
+    "movement": "plyometric",
+    "defaultSets": 4,
+    "repRange": "5-8",
+    "restSeconds": 75
+  },
+  {
+    "id": "bw_handstand_hold",
+    "name": "Parada de manos asistida",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "core",
+      "triceps"
+    ],
+    "equipment": [
+      "pared"
+    ],
+    "level": "advanced",
+    "movement": "isometric",
+    "defaultSets": 4,
+    "repRange": "15-40 s",
+    "restSeconds": 90
+  },
+  {
+    "id": "bw_shoulder_tap",
+    "name": "Toques de hombro en plancha",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "core_control",
+    "defaultSets": 3,
+    "repRange": "12-24 total",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_crab_walk",
+    "name": "Caminata de cangrejo",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders",
+      "glutes"
+    ],
+    "equipment": [],
+    "level": "intermediate",
+    "movement": "conditioning",
+    "defaultSets": 3,
+    "repRange": "20-40 s",
+    "restSeconds": 45
+  },
+  {
+    "id": "bw_tuck_jump",
+    "name": "Saltos con rodillas al pecho",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "core"
+    ],
+    "equipment": [],
+    "level": "advanced",
+    "movement": "plyometric",
+    "defaultSets": 4,
+    "repRange": "6-12",
+    "restSeconds": 60
+  },
+  {
+    "id": "bw_inchworm",
+    "name": "Inchworm",
+    "aliases": [],
+    "mode": [
+      "bodyweight",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "core",
+      "shoulders",
+      "hamstrings"
+    ],
+    "equipment": [],
+    "level": "beginner",
+    "movement": "mobility",
+    "defaultSets": 3,
+    "repRange": "6-10",
+    "restSeconds": 45
+  },
+  {
+    "id": "gym_incline_bench",
+    "name": "Press inclinado con barra",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": [
+      "barra",
+      "banco inclinado"
+    ],
+    "level": "intermediate",
+    "movement": "push_horizontal",
+    "defaultSets": 4,
+    "repRange": "6-10",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_incline_db",
+    "name": "Press inclinado con mancuernas",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": [
+      "mancuernas",
+      "banco inclinado"
+    ],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_chest_press",
+    "name": "Press de pecho en máquina",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": [
+      "máquina de pecho"
+    ],
+    "level": "beginner",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_cable_fly",
+    "name": "Aperturas en polea",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": [
+      "poleas"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "12-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_pec_deck",
+    "name": "Pec deck",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "máquina pec deck"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_barbell_row",
+    "name": "Remo con barra",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "rear_delts"
+    ],
+    "equipment": [
+      "barra",
+      "discos"
+    ],
+    "level": "intermediate",
+    "movement": "pull_horizontal",
+    "defaultSets": 4,
+    "repRange": "6-10",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_db_row",
+    "name": "Remo con mancuerna",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "mancuerna",
+      "banco"
+    ],
+    "level": "beginner",
+    "movement": "pull_horizontal",
+    "defaultSets": 3,
+    "repRange": "8-12 por lado",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_tbar_row",
+    "name": "Remo T",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "rear_delts"
+    ],
+    "equipment": [
+      "barra T o máquina"
+    ],
+    "level": "intermediate",
+    "movement": "pull_horizontal",
+    "defaultSets": 4,
+    "repRange": "8-12",
+    "restSeconds": 105
+  },
+  {
+    "id": "gym_assisted_pullup",
+    "name": "Dominada asistida",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "máquina asistida"
+    ],
+    "level": "beginner",
+    "movement": "pull_vertical",
+    "defaultSets": 4,
+    "repRange": "6-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_straight_arm_pulldown",
+    "name": "Jalón con brazos rectos",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "core"
+    ],
+    "equipment": [
+      "polea alta"
+    ],
+    "level": "beginner",
+    "movement": "pull_vertical",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_deadlift",
+    "name": "Peso muerto convencional",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "back",
+      "legs",
+      "glutes"
+    ],
+    "equipment": [
+      "barra",
+      "discos"
+    ],
+    "level": "advanced",
+    "movement": "hinge",
+    "defaultSets": 3,
+    "repRange": "3-6",
+    "restSeconds": 180
+  },
+  {
+    "id": "gym_hack_squat",
+    "name": "Hack squat",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "máquina hack"
+    ],
+    "level": "intermediate",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "8-12",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_goblet_squat",
+    "name": "Sentadilla goblet",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "core"
+    ],
+    "equipment": [
+      "mancuerna o kettlebell"
+    ],
+    "level": "beginner",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "10-15",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_front_squat",
+    "name": "Sentadilla frontal",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "core",
+      "glutes"
+    ],
+    "equipment": [
+      "barra",
+      "rack"
+    ],
+    "level": "advanced",
+    "movement": "squat",
+    "defaultSets": 4,
+    "repRange": "5-8",
+    "restSeconds": 150
+  },
+  {
+    "id": "gym_leg_extension",
+    "name": "Extensión de cuádriceps",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "máquina de extensión"
+    ],
+    "level": "beginner",
+    "movement": "knee_extension",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_hip_thrust",
+    "name": "Hip thrust con barra",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "barra",
+      "banco",
+      "discos"
+    ],
+    "level": "intermediate",
+    "movement": "hinge",
+    "defaultSets": 4,
+    "repRange": "8-12",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_cable_kickback",
+    "name": "Patada de glúteo en polea",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": [
+      "polea baja",
+      "tobillera"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "12-15 por lado",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_hip_abductor",
+    "name": "Abducción de cadera en máquina",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [
+      "glutes"
+    ],
+    "equipment": [
+      "máquina abductora"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_seated_calf",
+    "name": "Elevación de gemelos sentado",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "máquina de gemelos"
+    ],
+    "level": "beginner",
+    "movement": "calf",
+    "defaultSets": 4,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_standing_calf",
+    "name": "Elevación de gemelos de pie",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "legs"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "máquina o mancuernas"
+    ],
+    "level": "beginner",
+    "movement": "calf",
+    "defaultSets": 4,
+    "repRange": "10-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_overhead_press",
+    "name": "Press militar con barra",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "core"
+    ],
+    "equipment": [
+      "barra",
+      "rack"
+    ],
+    "level": "intermediate",
+    "movement": "push_vertical",
+    "defaultSets": 4,
+    "repRange": "6-10",
+    "restSeconds": 120
+  },
+  {
+    "id": "gym_arnold_press",
+    "name": "Press Arnold",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "mancuernas"
+    ],
+    "level": "intermediate",
+    "movement": "push_vertical",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 90
+  },
+  {
+    "id": "gym_reverse_fly",
+    "name": "Aperturas inversas",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "rear_delts",
+      "back"
+    ],
+    "equipment": [
+      "mancuernas o máquina"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "12-20",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_front_raise",
+    "name": "Elevaciones frontales",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "mancuernas o disco"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_shrug",
+    "name": "Encogimientos de trapecio",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "back"
+    ],
+    "secondaryMuscles": [
+      "arms"
+    ],
+    "equipment": [
+      "barra o mancuernas"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 4,
+    "repRange": "10-15",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_hammer_curl",
+    "name": "Curl martillo",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "mancuernas"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_preacher_curl",
+    "name": "Curl predicador",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "banco predicador",
+      "barra EZ"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_cable_curl",
+    "name": "Curl en polea",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "biceps"
+    ],
+    "equipment": [
+      "polea baja"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_skullcrusher",
+    "name": "Press francés tumbado",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "barra EZ",
+      "banco"
+    ],
+    "level": "intermediate",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "8-12",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_overhead_triceps",
+    "name": "Extensión de tríceps sobre cabeza",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "equipment": [
+      "mancuerna o polea"
+    ],
+    "level": "beginner",
+    "movement": "isolation",
+    "defaultSets": 3,
+    "repRange": "10-15",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_closegrip_bench",
+    "name": "Press banca agarre cerrado",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "arms"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "chest"
+    ],
+    "equipment": [
+      "barra",
+      "banco"
+    ],
+    "level": "intermediate",
+    "movement": "push_horizontal",
+    "defaultSets": 3,
+    "repRange": "6-10",
+    "restSeconds": 105
+  },
+  {
+    "id": "gym_hanging_leg_raise",
+    "name": "Elevación de piernas colgado",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "hip_flexors"
+    ],
+    "equipment": [
+      "barra de dominadas"
+    ],
+    "level": "intermediate",
+    "movement": "core_flexion",
+    "defaultSets": 3,
+    "repRange": "8-15",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_ab_wheel",
+    "name": "Rueda abdominal",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "equipment": [
+      "rueda abdominal"
+    ],
+    "level": "intermediate",
+    "movement": "core_control",
+    "defaultSets": 3,
+    "repRange": "6-12",
+    "restSeconds": 75
+  },
+  {
+    "id": "gym_pallof_press",
+    "name": "Press Pallof",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [],
+    "equipment": [
+      "polea o banda"
+    ],
+    "level": "beginner",
+    "movement": "anti_rotation",
+    "defaultSets": 3,
+    "repRange": "10-15 por lado",
+    "restSeconds": 60
+  },
+  {
+    "id": "gym_sled_push",
+    "name": "Empuje de trineo",
+    "aliases": [],
+    "mode": [
+      "gym",
+      "mixed"
+    ],
+    "primaryMuscles": [
+      "full_body"
+    ],
+    "secondaryMuscles": [
+      "legs",
+      "core",
+      "shoulders"
+    ],
+    "equipment": [
+      "trineo",
+      "discos"
+    ],
+    "level": "intermediate",
+    "movement": "conditioning",
+    "defaultSets": 5,
+    "repRange": "15-30 m",
+    "restSeconds": 90
+  }
+]

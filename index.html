@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101114">
+  <title>FitForge V0.3.2.1</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">FITFORGE · V0.3.2</p>
+        <h1>Entrena a tu manera</h1>
+        <p class="muted">Entrenamiento, cuerpo y comida accesible.</p>
+      </div>
+      <button id="themeButton" class="icon-button" type="button" aria-label="Cambiar tema">☀</button>
+    </header>
+
+    <main>
+      <section id="homeView" class="view active" data-view="home">
+        <article class="hero-card">
+          <span class="tag">ENTRENAMIENTO DE HOY</span>
+          <h2 id="todayTitle">Cuerpo completo</h2>
+          <p id="todayMeta">30 min · Peso corporal</p>
+          <button class="primary-button" type="button" data-go="generate">Crear entrenamiento</button>
+        </article>
+
+        <article id="resumeCard" class="resume-card" hidden>
+          <div><p class="eyebrow">SESIÓN EN CURSO</p><strong>Tienes un entrenamiento sin terminar</strong></div>
+          <button class="primary-button small" type="button" data-go="workout">Continuar</button>
+        </article>
+
+        <section class="section-block">
+          <div class="section-heading"><h2>Meta semanal OMS</h2><span>Lunes a domingo</span></div>
+          <article class="goal-card">
+            <div class="goal-row"><span>Días de fuerza</span><strong id="strengthDays">0 / 2</strong></div>
+            <div class="bar"><i id="strengthBar"></i></div>
+            <div class="goal-row"><span>Minutos activos</span><strong id="activeMinutes">0 / 150</strong></div>
+            <div class="bar"><i id="minutesBar"></i></div>
+            <p class="hint">Referencia: al menos 2 días de fuerza y 150 min de actividad moderada por semana.</p>
+          </article>
+        </section>
+
+        <section class="section-block">
+          <div class="section-heading">
+            <h2>Acceso rápido</h2>
+          </div>
+          <div class="quick-grid">
+            <button type="button" class="quick-card" data-preset="bodyweight"><span>🤸</span><strong>Peso propio</strong><small>Sin equipo</small></button>
+            <button type="button" class="quick-card" data-preset="gym"><span>🏋️</span><strong>Gimnasio</strong><small>Pesas y máquinas</small></button>
+            <button type="button" class="quick-card" data-preset="mixed"><span>⚡</span><strong>Mixto</strong><small>Combina ambos</small></button>
+            <button type="button" class="quick-card" data-go="body"><span>📷</span><strong>Análisis</strong><small>Fotos y medidas</small></button>
+            <button type="button" class="quick-card" data-go="food"><span>🍳</span><strong>Comida</strong><small>Con lo de casa</small></button>
+            <button type="button" class="quick-card" data-go="library"><span>📚</span><strong>Ejercicios</strong><small>100 movimientos</small></button>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="section-heading"><h2>Resumen</h2><span>Esta semana</span></div>
+          <div class="stats-grid">
+            <article><strong id="workoutCount">0</strong><span>Sesiones</span></article>
+            <article><strong id="minuteCount">0</strong><span>Minutos</span></article>
+            <article><strong id="exerciseCount">100</strong><span>Ejercicios</span></article>
+          </div>
+        </section>
+      </section>
+
+      <section id="generateView" class="view" data-view="generate">
+        <div class="section-heading"><div><p class="eyebrow">GENERADOR</p><h2>Configura tu sesión</h2></div></div>
+        <form id="generatorForm" class="form-card">
+          <fieldset>
+            <legend>Modalidad</legend>
+            <div class="segmented">
+              <label><input type="radio" name="mode" value="bodyweight" checked><span>Peso propio</span></label>
+              <label><input type="radio" name="mode" value="gym"><span>Gym</span></label>
+              <label><input type="radio" name="mode" value="mixed"><span>Mixto</span></label>
+            </div>
+          </fieldset>
+          <label class="field">Zona
+            <select id="muscleSelect" name="muscle">
+              <option value="full_body">Cuerpo completo</option>
+              <option value="chest">Pecho</option>
+              <option value="back">Espalda</option>
+              <option value="legs">Piernas</option>
+              <option value="shoulders">Hombros</option>
+              <option value="arms">Brazos</option>
+              <option value="core">Core</option>
+            </select>
+          </label>
+          <label class="field">Duración
+            <select id="durationSelect" name="duration">
+              <option value="15">15 minutos</option>
+              <option value="30" selected>30 minutos</option>
+              <option value="45">45 minutos</option>
+              <option value="60">60 minutos</option>
+            </select>
+          </label>
+          <label class="field">Nivel
+            <select id="levelSelect" name="level">
+              <option value="beginner">Principiante</option>
+              <option value="intermediate" selected>Intermedio</option>
+              <option value="advanced">Avanzado</option>
+            </select>
+          </label>
+          <button class="primary-button" type="submit">Generar rutina</button>
+          <button class="secondary-button" type="button" data-go="library">Ver biblioteca de ejercicios</button>
+        </form>
+        <div id="routineResult" class="routine-result" aria-live="polite"></div>
+      </section>
+
+
+      <section id="workoutView" class="view" data-view="workout">
+        <div class="section-heading"><div><p class="eyebrow">MODO ENTRENAMIENTO</p><h2 id="workoutTitle">Rutina activa</h2></div><span id="workoutProgress">0/0</span></div>
+        <article id="activeExercise" class="active-exercise empty-state"><span>🏋️</span><h3>Genera una rutina primero</h3><p>Luego podrás iniciar sus series y descansos.</p><button class="secondary-button" type="button" data-go="generate">Ir al generador</button></article>
+        <article id="timerCard" class="timer-card" hidden><p class="eyebrow">DESCANSO</p><strong id="timerDisplay">00:00</strong><div class="timer-actions"><button id="timerMinus" type="button">−15 s</button><button id="timerSkip" type="button">Saltar</button><button id="timerPlus" type="button">+15 s</button></div></article>
+        <div id="workoutQueue" class="workout-queue"></div>
+      </section>
+
+      <section id="bodyView" class="view" data-view="body">
+        <div class="section-heading"><div><p class="eyebrow">ANÁLISIS CORPORAL</p><h2>Fotos y medidas</h2></div></div>
+        <article id="ageGate" class="form-card age-gate">
+          <h3>Solo para mayores de 18 años</h3>
+          <p class="hint">El análisis corporal, el % de grasa y los planes de calorías están pensados para adultos. Si eres menor de edad, consulta con un profesional de la salud o con tus padres o tutores antes de seguir una dieta o medir tu cuerpo.</p>
+          <label class="check-line"><input type="checkbox" id="ageConfirm"> Confirmo que tengo 18 años o más</label>
+          <button class="primary-button" type="button" id="ageContinue" disabled>Continuar</button>
+        </article>
+        <div id="bodyContent" hidden>
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" data-body-tab="photo">Foto</button>
+          <button class="tab" type="button" data-body-tab="measure">Medidas</button>
+          <button class="tab" type="button" data-body-tab="gallery">Comparar</button>
+        </div>
+
+        <div class="body-panel active" data-body-panel="photo">
+          <article class="form-card">
+            <div class="segmented two">
+              <label><input type="radio" name="photoView" value="front" checked><span>Frontal</span></label>
+              <label><input type="radio" name="photoView" value="side"><span>Lateral</span></label>
+            </div>
+            <ul class="tips">
+              <li>Cuerpo completo, de la cabeza a los pies.</li>
+              <li>Teléfono a la altura de la cintura, a unos 2-3 m.</li>
+              <li>Ropa ajustada, buena luz y fondo liso.</li>
+              <li>Misma hora y mismo lugar para comparar.</li>
+            </ul>
+            <div class="grid2">
+              <label class="primary-button file-button">📷 Cámara<input id="photoCamera" class="photo-input" type="file" accept="image/*" capture="environment" hidden></label>
+              <label class="secondary-button file-button">🖼 Galería<input id="photoInput" class="photo-input" type="file" accept="image/*" hidden></label>
+            </div>
+            <p class="hint">Si estás solo: apoya el teléfono, usa el temporizador de tu app de cámara y luego elige la foto desde Galería.</p>
+            <p class="hint">🔒 La foto se analiza y guarda solo en tu teléfono; nunca se sube. La primera vez, la app descarga el modelo de detección desde jsDelivr y Google: esos servicios ven tu IP, no tu foto. Las fotos no están cifradas: cualquiera con acceso a tu teléfono desbloqueado podría verlas.</p>
+          </article>
+          <div id="analysisStatus" class="status" aria-live="polite"></div>
+          <div class="canvas-wrap" id="canvasWrap" hidden><canvas id="photoCanvas"></canvas></div>
+          <div id="manualBar" class="manual-bar" hidden></div>
+          <div id="analysisResult"></div>
+        </div>
+
+        <div class="body-panel" data-body-panel="measure">
+          <form id="measureForm" class="form-card">
+            <div class="segmented two">
+              <label><input type="radio" name="sex" value="m" checked><span>Hombre</span></label>
+              <label><input type="radio" name="sex" value="f"><span>Mujer</span></label>
+            </div>
+            <div class="grid2">
+              <label class="field">Peso (kg)<input name="weight" type="number" step="0.1" min="25" max="300" required></label>
+              <label class="field">Altura (cm)<input name="height" type="number" step="0.5" min="120" max="230" required></label>
+              <label class="field">Cintura (cm)<input name="waist" type="number" step="0.5" min="40" max="200" required></label>
+              <label class="field">Cuello (cm)<input name="neck" type="number" step="0.5" min="20" max="70" required></label>
+              <label class="field hip-field">Cadera (cm)<input name="hip" type="number" step="0.5" min="50" max="200"></label>
+            </div>
+            <p class="hint">Cintura a la altura del ombligo, relajado. Cuello bajo la nuez. Cadera en la parte más ancha.</p>
+            <button class="primary-button" type="submit">Calcular y guardar</button>
+          </form>
+          <div id="measureResult" aria-live="polite"></div>
+          <div id="measureHistory"></div>
+        </div>
+
+        <div class="body-panel" data-body-panel="gallery">
+          <p class="hint">Elige dos fotos para compararlas. Desliza para ver el antes y el después.</p>
+          <div id="compareBox"></div>
+          <div id="photoGallery" class="photo-grid"></div>
+        </div>
+      </div>
+      </section>
+
+      <section id="foodView" class="view" data-view="food">
+        <div class="section-heading"><div><p class="eyebrow">GUÍA DE COMIDA</p><h2>Con lo que hay en casa</h2></div></div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" data-food-tab="plan">Mi plan</button>
+          <button class="tab" type="button" data-food-tab="pantry">Despensa</button>
+          <button class="tab" type="button" data-food-tab="recipes">Recetas</button>
+        </div>
+
+        <div class="food-panel active" data-food-panel="plan">
+          <form id="nutritionForm" class="form-card">
+            <div class="grid2">
+              <label class="field">Peso (kg)<input name="weight" type="number" step="0.1" min="30" max="300" required></label>
+              <label class="field">Altura (cm)<input name="height" type="number" step="0.5" min="120" max="230" required></label>
+              <label class="field">Edad<input name="age" type="number" min="12" max="90" required></label>
+              <label class="field">Sexo<select name="sex"><option value="m">Hombre</option><option value="f">Mujer</option></select></label>
+              <label class="field">Actividad<select name="activity"><option value="1.375">Ligera (1-3 días)</option><option value="1.55" selected>Moderada (3-5 días)</option><option value="1.725">Alta (6-7 días)</option></select></label>
+              <label class="field">Objetivo<select name="goal"><option value="lose">Perder grasa</option><option value="keep" selected>Mantener</option><option value="gain">Ganar músculo</option></select></label>
+              <label class="field">Embarazo / lactancia<select name="pregnancy"><option value="no" selected>No aplica</option><option value="pregnant">Embarazada</option><option value="lactating">Dando lactancia</option></select></label>
+              <label class="field">País / nombres<select name="region"><option value="ve">Venezuela</option><option value="co">Colombia</option><option value="mx">México</option><option value="ar">Argentina</option><option value="cl">Chile</option><option value="do">Rep. Dominicana</option><option value="es">España</option></select></label>
+            </div>
+            <button class="primary-button" type="submit">Calcular y armar mi día</button>
+          </form>
+          <div id="nutritionTargets" aria-live="polite"></div>
+          <div id="dayPlan"></div>
+        </div>
+
+        <div class="food-panel" data-food-panel="pantry">
+          <fieldset class="pantry-group allergy-group"><legend>⚠ Alergias / no como</legend><div id="allergyList" class="chip-row"></div>
+            <p class="hint">Las recetas con esos ingredientes se ocultan de la lista y del plan. Revisa siempre las etiquetas de los productos envasados: pueden tener trazas.</p></fieldset>
+          <p class="hint">Marca lo que tienes. Las recetas se filtran con esto. Sal, especias y agua se asumen.</p>
+          <div class="pantry-actions"><button type="button" class="filter" id="pantryAll">Marcar todo</button><button type="button" class="filter" id="pantryNone">Desmarcar todo</button></div>
+          <div id="pantryList" class="pantry-list"></div>
+        </div>
+
+        <div class="food-panel" data-food-panel="recipes">
+          <div class="filter-row" id="recipeFilters">
+            <button class="filter active" type="button" data-meal="all">Todas</button>
+            <button class="filter" type="button" data-meal="desayuno">Desayuno</button>
+            <button class="filter" type="button" data-meal="almuerzo">Almuerzo</button>
+            <button class="filter" type="button" data-meal="cena">Cena</button>
+            <button class="filter" type="button" data-meal="merienda">Merienda</button>
+          </div>
+          <label class="check-line"><input type="checkbox" id="onlyAvailable" checked> Solo lo que puedo hacer con mi despensa</label>
+          <div id="recipeList"></div>
+        </div>
+      </section>
+      <section id="libraryView" class="view" data-view="library">
+        <div class="section-heading"><div><p class="eyebrow">BIBLIOTECA</p><h2>Ejercicios</h2></div><span id="libraryCount">0</span></div>
+        <input id="exerciseSearch" class="search-input" type="search" placeholder="Buscar ejercicio o músculo…" autocomplete="off">
+        <div id="exerciseFilters" class="filter-row">
+          <button class="filter active" type="button" data-filter="all">Todos</button>
+          <button class="filter" type="button" data-filter="bodyweight">Peso propio</button>
+          <button class="filter" type="button" data-filter="gym">Gym</button>
+        </div>
+        <div id="exerciseList" class="exercise-list"></div>
+      </section>
+
+      <section id="progressView" class="view" data-view="progress">
+        <div class="section-heading"><div><p class="eyebrow">PROGRESO</p><h2>Tu actividad</h2></div></div>
+        <article class="empty-state" id="progressEmpty">
+          <span>📈</span><h3>Aún no hay entrenamientos</h3><p>Completa una rutina para comenzar tu historial.</p>
+          <button class="secondary-button" type="button" data-go="generate">Crear primera rutina</button>
+        </article>
+        <div id="historyList" class="history-list"></div>
+        <article class="form-card backup-card">
+          <div><p class="eyebrow">COPIA DE SEGURIDAD</p><h3>Tus datos viven en este teléfono</h3></div>
+          <p class="hint" id="storageStatus">Comprobando almacenamiento…</p>
+          <div class="grid2">
+            <button class="primary-button" type="button" id="exportBtn">⬇ Exportar</button>
+            <label class="secondary-button file-button">⬆ Importar<input id="importInput" type="file" accept="application/json,.json" hidden></label>
+          </div>
+          <p class="hint">Incluye historial, sesión activa, medidas, fotos, despensa, alergias y perfil. Guarda el archivo en Drive, en el correo o en tu PC. Ojo: contiene tus fotos.</p>
+          <button class="danger-button" type="button" id="wipeBtn">🗑 Borrar todos mis datos</button>
+          <p class="status" id="backupMsg" aria-live="polite"></p>
+        </article>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <button type="button" class="nav-item active" data-go="home"><span>⌂</span><small>Inicio</small></button>
+      <button type="button" class="nav-item" data-go="generate"><span>＋</span><small>Entrenar</small></button>
+      <button type="button" class="nav-item" data-go="body"><span>◎</span><small>Cuerpo</small></button>
+      <button type="button" class="nav-item" data-go="food"><span>◍</span><small>Comida</small></button>
+      <button type="button" class="nav-item" data-go="progress"><span>↗</span><small>Progreso</small></button>
+    </nav>
+  </div>
+  <script src="assets/guard.js" defer></script>
+  <script src="assets/app.js" defer></script>
+  <script src="assets/body.js" defer></script>
+  <script src="assets/nutrition.js" defer></script>
+  <script src="assets/backup.js" defer></script>
+</body>
+</html>

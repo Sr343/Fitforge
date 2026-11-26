@@ -1,0 +1,684 @@
+[
+ {
+  "id": "arroz",
+  "name": "Arroz",
+  "regional": {},
+  "group": "cereal",
+  "kcal100": 360,
+  "protein100": 7,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 70,
+  "unit": {
+   "grams": 185,
+   "singular": "taza de arroz crudo",
+   "plural": "tazas de arroz crudo"
+  },
+  "allergens": []
+ },
+ {
+  "id": "pasta",
+  "name": "Pasta",
+  "regional": {
+   "es": "Pasta",
+   "mx": "Sopa/pasta"
+  },
+  "group": "cereal",
+  "kcal100": 370,
+  "protein100": 13,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 90,
+  "unit": {
+   "grams": 100,
+   "singular": "taza de pasta seca",
+   "plural": "tazas de pasta seca"
+  },
+  "allergens": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "avena",
+  "name": "Avena en hojuelas",
+  "regional": {},
+  "group": "cereal",
+  "kcal100": 380,
+  "protein100": 13,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 50,
+  "unit": {
+   "grams": 90,
+   "singular": "taza de avena",
+   "plural": "tazas de avena"
+  },
+  "allergens": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "harina_maiz",
+  "name": "Harina de maíz precocida",
+  "regional": {
+   "mx": "Harina de maíz (masa)",
+   "co": "Harina para arepas",
+   "ar": "Harina de maíz"
+  },
+  "group": "cereal",
+  "kcal100": 360,
+  "protein100": 7,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 70,
+  "unit": {
+   "grams": 70,
+   "singular": "arepa mediana (harina)",
+   "plural": "arepas medianas (harina)"
+  },
+  "allergens": []
+ },
+ {
+  "id": "pan",
+  "name": "Pan",
+  "regional": {},
+  "group": "cereal",
+  "kcal100": 265,
+  "protein100": 9,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 60,
+  "unit": {
+   "grams": 30,
+   "singular": "rebanada de pan",
+   "plural": "rebanadas de pan"
+  },
+  "allergens": [
+   "gluten"
+  ]
+ },
+ {
+  "id": "papa",
+  "name": "Papa",
+  "regional": {
+   "es": "Patata"
+  },
+  "group": "tuberculo",
+  "kcal100": 77,
+  "protein100": 2,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 150,
+  "unit": {
+   "grams": 150,
+   "singular": "papa mediana",
+   "plural": "papas medianas"
+  },
+  "allergens": []
+ },
+ {
+  "id": "yuca",
+  "name": "Yuca",
+  "regional": {
+   "ar": "Mandioca",
+   "br": "Mandioca"
+  },
+  "group": "tuberculo",
+  "kcal100": 160,
+  "protein100": 1.4,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 200,
+  "unit": {
+   "grams": 200,
+   "singular": "trozo mediano de yuca",
+   "plural": "trozos medianos de yuca"
+  },
+  "allergens": []
+ },
+ {
+  "id": "platano",
+  "name": "Plátano",
+  "regional": {
+   "mx": "Plátano macho",
+   "ar": "Plátano para cocinar"
+  },
+  "group": "tuberculo",
+  "kcal100": 122,
+  "protein100": 1.3,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 150,
+  "unit": {
+   "grams": 200,
+   "singular": "plátano mediano",
+   "plural": "plátanos medianos"
+  },
+  "allergens": []
+ },
+ {
+  "id": "caraotas",
+  "name": "Caraotas",
+  "regional": {
+   "mx": "Frijoles",
+   "co": "Frijoles",
+   "ar": "Porotos",
+   "cl": "Porotos",
+   "es": "Alubias/judías",
+   "do": "Habichuelas"
+  },
+  "group": "legumbre",
+  "kcal100": 340,
+  "protein100": 21,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 60,
+  "unit": {
+   "grams": 190,
+   "singular": "taza de caraotas secas",
+   "plural": "tazas de caraotas secas"
+  },
+  "cookedFactor": 2.5,
+  "dryWeight": true,
+  "allergens": []
+ },
+ {
+  "id": "lentejas",
+  "name": "Lentejas",
+  "regional": {},
+  "group": "legumbre",
+  "kcal100": 350,
+  "protein100": 24,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 60,
+  "unit": {
+   "grams": 190,
+   "singular": "taza de lentejas secas",
+   "plural": "tazas de lentejas secas"
+  },
+  "cookedFactor": 2.5,
+  "dryWeight": true,
+  "allergens": []
+ },
+ {
+  "id": "garbanzos",
+  "name": "Garbanzos",
+  "regional": {},
+  "group": "legumbre",
+  "kcal100": 364,
+  "protein100": 19,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 70,
+  "unit": {
+   "grams": 200,
+   "singular": "taza de garbanzos secos",
+   "plural": "tazas de garbanzos secos"
+  },
+  "cookedFactor": 2.3,
+  "dryWeight": true,
+  "allergens": []
+ },
+ {
+  "id": "huevo",
+  "name": "Huevos",
+  "regional": {},
+  "group": "proteina",
+  "kcal100": 143,
+  "protein100": 12.6,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 100,
+  "unit": {
+   "grams": 50,
+   "singular": "huevo",
+   "plural": "huevos"
+  },
+  "allergens": [
+   "huevo"
+  ]
+ },
+ {
+  "id": "pollo",
+  "name": "Pollo (sin piel)",
+  "regional": {},
+  "group": "proteina",
+  "kcal100": 120,
+  "protein100": 21,
+  "costTier": 2,
+  "needsFridge": true,
+  "typicalPortion": 150,
+  "unit": {
+   "grams": 120,
+   "singular": "filete mediano de pollo",
+   "plural": "filetes medianos de pollo"
+  },
+  "allergens": []
+ },
+ {
+  "id": "higado",
+  "name": "Hígado de pollo o res",
+  "regional": {},
+  "group": "proteina",
+  "kcal100": 125,
+  "protein100": 18,
+  "costTier": 1,
+  "needsFridge": true,
+  "typicalPortion": 150,
+  "unit": {
+   "grams": 100,
+   "singular": "filete de hígado",
+   "plural": "filetes de hígado"
+  },
+  "allergens": []
+ },
+ {
+  "id": "carne_molida",
+  "name": "Carne molida",
+  "regional": {
+   "ar": "Carne picada",
+   "es": "Carne picada"
+  },
+  "group": "proteina",
+  "kcal100": 254,
+  "protein100": 17,
+  "costTier": 2,
+  "needsFridge": true,
+  "typicalPortion": 120,
+  "unit": {
+   "grams": 225,
+   "singular": "taza de carne molida",
+   "plural": "tazas de carne molida"
+  },
+  "allergens": []
+ },
+ {
+  "id": "sardinas",
+  "name": "Sardinas en lata",
+  "regional": {},
+  "group": "proteina",
+  "kcal100": 208,
+  "protein100": 25,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 120,
+  "unit": {
+   "grams": 120,
+   "singular": "lata de sardinas",
+   "plural": "latas de sardinas"
+  },
+  "allergens": [
+   "pescado"
+  ]
+ },
+ {
+  "id": "atun",
+  "name": "Atún en lata",
+  "regional": {},
+  "group": "proteina",
+  "kcal100": 116,
+  "protein100": 26,
+  "costTier": 2,
+  "needsFridge": false,
+  "typicalPortion": 120,
+  "unit": {
+   "grams": 120,
+   "singular": "lata de atún (escurrida)",
+   "plural": "latas de atún (escurridas)"
+  },
+  "allergens": [
+   "pescado"
+  ]
+ },
+ {
+  "id": "leche",
+  "name": "Leche líquida",
+  "regional": {},
+  "group": "lacteo",
+  "kcal100": 61,
+  "protein100": 3.2,
+  "costTier": 1,
+  "needsFridge": true,
+  "typicalPortion": 250,
+  "unit": {
+   "grams": 240,
+   "singular": "taza de leche",
+   "plural": "tazas de leche"
+  },
+  "allergens": [
+   "lacteos"
+  ]
+ },
+ {
+  "id": "leche_polvo",
+  "name": "Leche en polvo",
+  "regional": {},
+  "group": "lacteo",
+  "kcal100": 496,
+  "protein100": 26,
+  "costTier": 2,
+  "needsFridge": false,
+  "typicalPortion": 30,
+  "unit": {
+   "grams": 7,
+   "singular": "cucharada de leche en polvo",
+   "plural": "cucharadas de leche en polvo"
+  },
+  "allergens": [
+   "lacteos"
+  ]
+ },
+ {
+  "id": "yogur",
+  "name": "Yogur natural",
+  "regional": {},
+  "group": "lacteo",
+  "kcal100": 61,
+  "protein100": 3.5,
+  "costTier": 2,
+  "needsFridge": true,
+  "typicalPortion": 200,
+  "unit": {
+   "grams": 245,
+   "singular": "taza de yogur",
+   "plural": "tazas de yogur"
+  },
+  "allergens": [
+   "lacteos"
+  ]
+ },
+ {
+  "id": "queso",
+  "name": "Queso blanco/fresco",
+  "regional": {
+   "mx": "Queso fresco",
+   "ar": "Queso fresco/cremoso"
+  },
+  "group": "lacteo",
+  "kcal100": 260,
+  "protein100": 18,
+  "costTier": 2,
+  "needsFridge": true,
+  "typicalPortion": 50,
+  "unit": {
+   "grams": 30,
+   "singular": "lonja gruesa de queso",
+   "plural": "lonjas gruesas de queso"
+  },
+  "allergens": [
+   "lacteos"
+  ]
+ },
+ {
+  "id": "mani",
+  "name": "Maní",
+  "regional": {
+   "mx": "Cacahuate",
+   "es": "Cacahuete"
+  },
+  "group": "grasa",
+  "kcal100": 567,
+  "protein100": 26,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 30,
+  "unit": {
+   "grams": 30,
+   "singular": "puñado de maní",
+   "plural": "puñados de maní"
+  },
+  "allergens": [
+   "mani"
+  ]
+ },
+ {
+  "id": "mantequilla_mani",
+  "name": "Mantequilla de maní",
+  "regional": {
+   "mx": "Crema de cacahuate",
+   "es": "Crema de cacahuete"
+  },
+  "group": "grasa",
+  "kcal100": 588,
+  "protein100": 25,
+  "costTier": 2,
+  "needsFridge": false,
+  "typicalPortion": 30,
+  "unit": {
+   "grams": 16,
+   "singular": "cucharada de mantequilla de maní",
+   "plural": "cucharadas de mantequilla de maní"
+  },
+  "allergens": [
+   "mani"
+  ]
+ },
+ {
+  "id": "cebolla",
+  "name": "Cebolla",
+  "regional": {},
+  "group": "vegetal",
+  "kcal100": 40,
+  "protein100": 1.1,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 30,
+  "unit": {
+   "grams": 110,
+   "singular": "cebolla mediana",
+   "plural": "cebollas medianas"
+  },
+  "allergens": []
+ },
+ {
+  "id": "tomate",
+  "name": "Tomate",
+  "regional": {
+   "mx": "Jitomate"
+  },
+  "group": "vegetal",
+  "kcal100": 18,
+  "protein100": 0.9,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 60,
+  "unit": {
+   "grams": 120,
+   "singular": "tomate mediano",
+   "plural": "tomates medianos"
+  },
+  "allergens": []
+ },
+ {
+  "id": "zanahoria",
+  "name": "Zanahoria",
+  "regional": {},
+  "group": "vegetal",
+  "kcal100": 41,
+  "protein100": 0.9,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 50,
+  "unit": {
+   "grams": 70,
+   "singular": "zanahoria mediana",
+   "plural": "zanahorias medianas"
+  },
+  "allergens": []
+ },
+ {
+  "id": "ajo",
+  "name": "Ajo",
+  "regional": {},
+  "group": "vegetal",
+  "kcal100": 149,
+  "protein100": 6.4,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 3,
+  "unit": {
+   "grams": 5,
+   "singular": "diente de ajo",
+   "plural": "dientes de ajo"
+  },
+  "allergens": []
+ },
+ {
+  "id": "pimenton",
+  "name": "Pimentón",
+  "regional": {
+   "es": "Pimiento",
+   "ar": "Morrón",
+   "mx": "Chile morrón",
+   "co": "Pimentón"
+  },
+  "group": "vegetal",
+  "kcal100": 26,
+  "protein100": 1,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 20,
+  "unit": {
+   "grams": 150,
+   "singular": "pimentón",
+   "plural": "pimentones"
+  },
+  "allergens": []
+ },
+ {
+  "id": "auyama",
+  "name": "Auyama",
+  "regional": {
+   "mx": "Calabaza",
+   "ar": "Zapallo",
+   "es": "Calabaza",
+   "co": "Ahuyama"
+  },
+  "group": "vegetal",
+  "kcal100": 26,
+  "protein100": 1,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 150,
+  "unit": {
+   "grams": 140,
+   "singular": "taza de auyama en cubos",
+   "plural": "tazas de auyama en cubos"
+  },
+  "allergens": []
+ },
+ {
+  "id": "repollo",
+  "name": "Repollo",
+  "regional": {
+   "es": "Col",
+   "ar": "Repollo"
+  },
+  "group": "vegetal",
+  "kcal100": 25,
+  "protein100": 1.3,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 80,
+  "unit": {
+   "grams": 70,
+   "singular": "taza de repollo rallado",
+   "plural": "tazas de repollo rallado"
+  },
+  "allergens": []
+ },
+ {
+  "id": "cambur",
+  "name": "Cambur",
+  "regional": {
+   "mx": "Plátano",
+   "co": "Banano",
+   "ar": "Banana",
+   "es": "Plátano",
+   "do": "Guineo"
+  },
+  "group": "fruta",
+  "kcal100": 89,
+  "protein100": 1.1,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 100,
+  "unit": {
+   "grams": 100,
+   "singular": "cambur",
+   "plural": "cambures"
+  },
+  "allergens": []
+ },
+ {
+  "id": "naranja",
+  "name": "Naranja",
+  "regional": {},
+  "group": "fruta",
+  "kcal100": 47,
+  "protein100": 0.9,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 150,
+  "unit": {
+   "grams": 150,
+   "singular": "naranja",
+   "plural": "naranjas"
+  },
+  "allergens": []
+ },
+ {
+  "id": "limon",
+  "name": "Limón",
+  "regional": {},
+  "group": "fruta",
+  "kcal100": 29,
+  "protein100": 1.1,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 20,
+  "unit": {
+   "grams": 50,
+   "singular": "limón",
+   "plural": "limones"
+  },
+  "allergens": []
+ },
+ {
+  "id": "aceite",
+  "name": "Aceite vegetal",
+  "regional": {},
+  "group": "grasa",
+  "kcal100": 884,
+  "protein100": 0,
+  "costTier": 1,
+  "needsFridge": false,
+  "typicalPortion": 5,
+  "unit": {
+   "grams": 5,
+   "singular": "cucharadita de aceite",
+   "plural": "cucharaditas de aceite"
+  },
+  "allergens": []
+ },
+ {
+  "id": "mantequilla",
+  "name": "Mantequilla/margarina",
+  "regional": {},
+  "group": "grasa",
+  "kcal100": 717,
+  "protein100": 0.9,
+  "costTier": 1,
+  "needsFridge": true,
+  "typicalPortion": 5,
+  "unit": {
+   "grams": 5,
+   "singular": "cucharadita de mantequilla",
+   "plural": "cucharaditas de mantequilla"
+  },
+  "allergens": [
+   "lacteos"
+  ]
+ }
+]
